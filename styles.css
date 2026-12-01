@@ -509,6 +509,15 @@ img { max-width: 100%; display: block; }
 .pay-note__text:last-child { margin-bottom: 0; }
 .pay-note__text strong { color: var(--text); }
 
+.local-link {
+  margin: 22px 0 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.local-link a { color: var(--accent); }
+.local-link a:hover { text-decoration: underline; }
+
 .pay-note__list {
   margin: 0 0 14px;
   padding: 0;
